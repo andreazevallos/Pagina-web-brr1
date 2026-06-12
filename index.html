@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hola este es sitio personal soy Karen Quispe Zamata, estudiante de Administración y Negocios en la Universidad Católica San Pablo (UCSP). Conoce mi formación académica actual, algunos cursos que llevo en el semestre y datos de contacto.">
+  <title>Andrea Milagros Zevallos Apaza</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #c06144;
+      --secondary-color: #e4b0a1;
+      --accent-color: #d2a394;
+      --text-color: #9e5133;
+      --light-text: #f0fdfb;
+      --background: #e0fbfc;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-color);
+      background-color: var(--background);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--primary-color);
+      color: var(--light-text);
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    nav.navbar {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--light-text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: linear-gradient(to bottom right, #005f73, #0a9396);
+      color: var(--light-text);
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 400;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+      color: #d0f4de;
+    }
+
+    main {
+      display: block;
+    }
+
+    .content-section {
+      padding: 3rem 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-title h2 {
+      font-size: 1.8rem;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title p {
+      color: var(--secondary-color);
+      font-size: 1rem;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .grid-item {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .grid-item h3 {
+      color: var(--primary-color);
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .grid-item p, .grid-item li {
+      color: #444;
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .grid-item ul {
+      padding-left: 1.2rem;
+    }
+
+    .collaborators {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .collaborator-link {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+
+    .contact-info {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .contact-info a {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: var(--primary-color);
+      color: var(--light-text);
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav.navbar {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 1rem;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 3rem 1.5rem;
+      }
+
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">San Pablo</div>
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#biografia">Biografía</a>
+      <a href="#estudios">Estudios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Presentación principal">
+      <h1>Andrea Zevallos Apaza</h1>
+      <p>Estudiante de Administración y Negocios en la UCSP</p>
+    </section>
+
+    <section id="biografia" class="content-section">
+      <div class="section-title">
+        <h2>Biografía</h2>
+      </div>
+      <div class="grid-container">
+        <div class="grid-item">
+         <p>Estudiante de <a href="https://ucsp.edu.pe/carreras/administracion-negocios/" target="_blank" rel="noopener noreferrer">Administración y Negocios</a> en la <a href="https://ucsp.edu.pe/" target="_blank" rel="noopener noreferrer">Universidad Católica San Pablo</a>, con interés en la rama de Marketing.</p>
+<p>Me caracterizo por ser una persona organizada y responsable con mi formación académica y profesional. Le doy importancia al desarrollo de habilidades blandas para el bien de desarrollo como persona. 
+</p>
+        </div>
+      </div>
+    </section>
+
+      <div class="grid-container">
+        <div class="grid-item">
+          <h3>Cursos Actuales</h3>
+          <ul>
+            <li>Diseño de Estrategias Omnicanal</li>
+            <li>Introducción a computación 1</li>
+            <li>Liderazgo</li>
+            <li>Logística</li>
+            <li>Microeconomía</li>
+          </ul>
+        </div>
+        <div class="grid-item">
+          <h3>Compañeros</h3>
+          <div class="collaborators">
+            <a class="collaborator-link" href="https://karenzamata.github.io/Karenquispezamata.github.io/#contacto">Karen Lizeth Quispe Zamata</a>
+           <a class="collaborator-link" href="https://andreasanchezaliaga.github.io/Andrea-Alexandra-S-nchez-Aliaga/">Andrea Alexandra Sanchez Aliaga</a>
+  
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="content-section">
+      <div class="section-title">
+        <h2>Contacto</h2>
+      </div>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:andrea.zevallos.apaza@ucsp.edu.pe">andrea.zevallos.apaza@ucsp.edu.pe</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/andrea-zevallos-0405a1241/" target="_blank" rel="noopener noreferrer">Andrea Milagros Zevallos Apaza</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Andrea Zevallos Apaza</p>
+    <p>Estudiante de Administración y Negocios en la <a href="https://ucsp.edu.pe/" target="_blank">UCSP</a></p>
+  </footer>
+</body>
+</html>
+</body>
+</html>
